@@ -1,3 +1,8 @@
+## 🎬 项目演示
+
+👉 视频演示地址：
+https://t.bilibili.com/1184372631044882436?share_source=pc_native
+
 # 🌍 AI Travel Agent
 
 一个基于大模型的智能旅行规划助手，支持多轮对话、实时数据查询、行程生成，并可一键导出 PDF 和发送到邮箱。
